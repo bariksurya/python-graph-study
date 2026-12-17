@@ -34,3 +34,12 @@ def find_circle_num(isConnected):
 
 isConnected = [[1,1,0],[1,1,0],[0,0,1]]
 print(find_circle_num(isConnected))
+
+assert find_circle_num([[1,1,0],[1,1,0],[0,0,1]]) == 2
+assert find_circle_num([[1,0,0],[0,1,0],[0,0,1]]) == 3
+print("All tests passed")
+
+'''
+Time Complexity = O(n3)
+Space Complexity = O(n)
+'''
